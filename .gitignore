@@ -1,0 +1,42 @@
+# Node modules and build artifacts
+node_modules/
+
+# Ignore environment files
+.env
+server/.env
+client/.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage
+coverage/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.idea/
+.vscode/
+.eslintcache
+
+# Build output
+client/dist/
+server/build/
+build/
+
+# Cache
+.cache/
+
+# Uploaded files (we keep .gitkeep to maintain the directory structure)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Misc
+*.pid
+tmp/
